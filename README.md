@@ -1,19 +1,10 @@
-<table>
- <tr> 
-<td align="center">
-<div align ="center">
-
-<img src="https://i.postimg.cc/dQ6xtqkk/Untitled179-0000-31-48-Restored2-20261212023046.png">
-
- </td>
-</table>
 
 
 <table>
  <tr> 
 <td align="center">
 <div align ="center">
-<img src="https://i.postimg.cc/yYVCvQ90/Untitled179-0000-31-48-Restored2-20261212023209.png">
+<img src="https://i.postimg.cc/CxQGrGrH/IMG-20261213-205529.png">
 
 <table>
  <tr> 
@@ -33,12 +24,3 @@ $\color{#2D2D2D}\text{𝘛𝘩𝘦 𝘴𝘢𝘭𝘢𝘥 𝘺𝘦𝘢𝘳𝘴, �
 </table>
 
 
-<table>
- <tr> 
-<td align="center">
-<div align ="center">
-
-<img src="https://i.postimg.cc/MZ5FKWMh/Untitled179-0000-31-48-Restored2-20261212023119.png">
-
- </td>
-</table>
